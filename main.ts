@@ -1,10 +1,10 @@
 // The Glasshouse Atlas — make.fun hand-in program (Node standard library only).
 // Copies the static game/ beside this file to /output (or MAKEFUN_OUTPUT_DIR
 // outside the grader) and writes dossier.json there with buildDossier from
-// the vendored make.fun library, under the scorer's caps. Screenshots are
-// stored in the repo as single-line base64 text (screenshots/*.jpg.b64) so
-// the repo stays UTF-8 text only; they are decoded back to .jpg files in
-// the output screenshots/ directory.
+// the vendored make.fun library, under the scorer's caps. Screenshots live
+// in screenshots/ as JPEG files (the first by name is the cover) and are
+// copied to the output screenshots/ directory; a stray *.jpg.b64 file, if
+// present, is decoded back to .jpg instead.
 //
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 

@@ -48,11 +48,10 @@ Deterministic screenshot states are available via query parameters, e.g.
 - `game/src/main.js` — game state, HUD, input, scoring, overlays
 - `game/src/scene.js` — seeded scene generation and all procedural painting
 - `game/src/audio.js` — procedural WebAudio chimes
-- `screenshots/` — four real browser renders of the game, stored as
-  single-line base64 text (`*.jpg.b64`) and decoded back to `.jpg` by `main.ts`
-- `main.ts` — make.fun hand-in: copies `game/` to the output directory,
-  decodes the base64 screenshots into `screenshots/` there, and writes
-  `dossier.json` via `vendor/makefun-game.ts`
+- `screenshots/` — 4 JPEG screenshots, real browser renders of the game
+  (the first by name is the cover)
+- `main.ts` — make.fun hand-in: copies `game/` and the JPEG screenshots to
+  the output directory and writes `dossier.json` via `vendor/makefun-game.ts`
 - `serve.ts` — tiny static server for local play (Node standard library only)
 
 ## Hand in
